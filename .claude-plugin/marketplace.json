@@ -1,0 +1,11 @@
+{
+  "name": "kuzgunay",
+  "owner": { "name": "kuzgunay" },
+  "plugins": [
+    {
+      "name": "kor-tema",
+      "source": "./",
+      "description": "Kor: gözü yormayan, kırmızı ve siyah ağırlıklı koyu tema"
+    }
+  ]
+}
